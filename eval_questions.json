@@ -1,0 +1,9 @@
+[
+  {"question": "How many rows are there?", "sql": "SELECT count(*) FROM data"},
+  {"question": "What is the total amount?", "sql": "SELECT sum(amount) FROM data"},
+  {"question": "Total quantity sold in Chennai", "sql": "SELECT sum(quantity) FROM data WHERE city = 'Chennai'"},
+  {"question": "Which city has the highest total amount? Return only the city.", "sql": "SELECT city FROM data GROUP BY city ORDER BY sum(amount) DESC LIMIT 1"},
+  {"question": "How many different products are there?", "sql": "SELECT count(DISTINCT product) FROM data"},
+  {"question": "What is the total amount for Mysuru?", "sql": "SELECT sum(amount) FROM data WHERE city = 'Mysuru'"},
+  {"question": "How many orders have a missing product?", "sql": "SELECT count(*) FROM data WHERE product IS NULL"}
+]
