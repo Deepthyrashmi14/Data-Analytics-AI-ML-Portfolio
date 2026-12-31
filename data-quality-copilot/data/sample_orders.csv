@@ -1,0 +1,12 @@
+order_id,city,product,quantity,amount
+1,Bengaluru,Keyboard,1,1200
+2, Mysuru ,Mouse,2,900
+3,Chennai,Monitor,1,9500
+4,Bengaluru,Mouse,1,450
+4,Bengaluru,Mouse,1,450
+5,Hyderabad,Keyboard,2,2400
+6,Chennai,,1,700
+7,Mysuru,Monitor,1,9800
+8,Bengaluru,Laptop,1,85000
+9,Hyderabad,Mouse,3,
+10,Chennai,Keyboard,1,1150
