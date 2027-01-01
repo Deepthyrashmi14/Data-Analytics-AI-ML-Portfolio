@@ -32,6 +32,19 @@ copy .env.example .env
 streamlit run app.py
 ```
 Add your API key and model name to `.env` to use the question feature.
+## PDF Question Answering Chatbot
+[View the code](pdf-chatbot)
+
+RAG app that answers questions from text PDFs and asks the model to cite page numbers.
+
+**Tech:** Python, Streamlit, pypdf, NumPy, Ollama
+
+## Online Store Sales Analysis
+[View the code](sales-analysis)
+
+Cleans and analyses synthetic order data, with charts and a dashboard.
+
+**Tech:** Python, NumPy, Pandas, SQLite, Matplotlib, Streamlit
 
 ## Skills
 Python, NumPy, Pandas, SQL, Excel, machine learning, NLP, LLMs, RAG, prompt engineering
