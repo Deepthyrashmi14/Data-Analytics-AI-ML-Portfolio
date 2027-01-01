@@ -15,4 +15,3 @@ Output: CSV files and database in `data/`, charts in `charts/`.
 4. Draw a histogram of order revenue.
 
 ## My insights
-Write 3 points here after looking at the charts.
