@@ -15,3 +15,8 @@ Output: CSV files and database in `data/`, charts in `charts/`.
 4. Draw a histogram of order revenue.
 
 ## My insights
+- Delhi had the highest revenue (31.7%), and Bengaluru the lowest (20.6%).
+- Laptops brought in 58.8% of revenue.
+- July was the strongest month and May the weakest.
+
+These findings come from synthetic data, not real sales.
